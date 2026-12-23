@@ -46,7 +46,7 @@
 
 #### ✅ **COMPREHENSIVE STRENGTHS:**
 
-- ✅ **Latest Security:** New Supabase API keys (sb_publishable_nDOtY1UHyrKCWlu2hU2ueg_fRRYs0hA)
+- ✅ **Latest Security:** New Supabase API keys (your_supabase_anon_key_here)
 - ✅ **Advanced 3D Graphics:** Enhanced3DAgent with React Three Fiber + GLB models
 - ✅ **Realistic Models:** humanoid_robot_face.glb (2.9MB), pax-a920_highpoly.glb (4.7MB)
 - ✅ **Enhanced Cube:** Updated CubePaymentEngine from cross-platform branch

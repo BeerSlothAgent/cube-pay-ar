@@ -4,7 +4,7 @@
 # This script creates a webhook for the Revolut Merchant API
 
 # Configuration
-API_KEY="sk_ZXzrNQBu3jAgK310spMgznoZxqclcsIP7BdZmUXo-UYMAfAfbX_ANT0mZokp12st"
+API_KEY="your_revolut_api_key_here"
 WEBHOOK_URL="https://your-ngrok-url.ngrok.io/api/revolut/webhook"  # Replace with your actual URL
 API_BASE="https://sandbox-merchant.revolut.com/api/1.0"
 

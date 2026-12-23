@@ -2,7 +2,7 @@ import { createClient } from "@supabase/supabase-js";
 
 const supabase = createClient(
   "https://vaygtgkqoxkcdjhczaqt.supabase.co",
-  "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZheWd0Z2txb3hrY2RqaGN6YXF0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3MjM3MzIxNjQsImV4cCI6MjAzOTMwODE2NH0.QGRdl2cN1LJe7eHvPxYzdjgfzGPGZAr7DWRCo48GcsQ"
+  process.env.VITE_SUPABASE_ANON_KEY
 );
 
 async function testDatabase() {

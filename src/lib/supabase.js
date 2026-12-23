@@ -6,7 +6,7 @@ const SUPABASE_URL =
   "https://ncjbwzibnqrbrvicdmec.supabase.co";
 const SUPABASE_ANON_KEY =
   import.meta.env.VITE_SUPABASE_ANON_KEY ||
-  "sb_publishable_nDOtY1UHyrKCWlu2hU2ueg_fRRYs0hA";
+  "your_supabase_anon_key_here";
 
 // Check if we have valid Supabase credentials
 const hasValidCredentials =
