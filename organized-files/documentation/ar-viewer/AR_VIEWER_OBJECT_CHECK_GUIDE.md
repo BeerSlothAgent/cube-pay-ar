@@ -46,7 +46,7 @@ node ar-viewer-diagnostics.js
 
 ```env
 VITE_SUPABASE_URL=https://ncjbwzibnqrbrvicdmec.supabase.co
-VITE_SUPABASE_ANON_KEY=sb_publishable_nDOtY1UHyrKCWlu2hU2ueg_fRRYs0hA
+VITE_SUPABASE_ANON_KEY=your_supabase_anon_key_here
 ```
 
 ### ❌ **"No active objects"**

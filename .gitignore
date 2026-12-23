@@ -295,3 +295,20 @@ tramp
 
 # Windows shortcuts
 *.lnk
+
+# Secrets: never commit real values. Only .env.example, with placeholders, belongs in git.
+.env
+.env.*
+*.env
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+credentials*.json
+service-account*.json
+secrets/
+.netlify/
+.vercel/

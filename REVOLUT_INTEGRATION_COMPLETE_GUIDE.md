@@ -455,9 +455,9 @@ export default async function handler(req, res) {
 ```bash
 # Revolut Sandbox Configuration
 REVOLUT_CLIENT_ID=96ca6a20-254d-46e7-aad1-46132e087901
-REVOLUT_ACCESS_TOKEN=sand_vfUxRQdLU8kVlztOYCLYNcXrBh0wXoKqGj0C7uIVxCc
+REVOLUT_ACCESS_TOKEN=your_revolut_access_token_here
 REVOLUT_API_BASE_URL=https://sandbox-merchant.revolut.com
-REVOLUT_WEBHOOK_SECRET=wsk_fRlH03El2veJJEIMalmaTMQ06cKP9sSb
+REVOLUT_WEBHOOK_SECRET=your_revolut_webhook_secret_here
 
 # Webhook Configuration
 WEBHOOK_URL=https://8323ecb51478.ngrok-free.app/api/revolut/webhook

@@ -7,9 +7,9 @@ async function checkDatabaseStructure() {
       {
         headers: {
           apikey:
-            "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImhscnZjamptd3h6cWl4endna3RkIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTcxOTEyNTQyMCwiZXhwIjoyMDM0NzAxNDIwfQ.xtOYjNRRkHEUFJCbGrG7dGd4KONhxTVRJxZ0dZkPfX8",
+            process.env.VITE_SUPABASE_SERVICE_ROLE_KEY,
           Authorization:
-            "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImhscnZjamptd3h6cWl4endna3RkIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTcxOTEyNTQyMCwiZXhwIjoyMDM0NzAxNDIwfQ.xtOYjNRRkHEUFJCbGrG7dGd4KONhxTVRJxZ0dZkPfX8",
+            "Bearer " + process.env.VITE_SUPABASE_SERVICE_ROLE_KEY,
           "Content-Type": "application/json",
         },
       }
@@ -37,9 +37,9 @@ async function checkDatabaseStructure() {
       {
         headers: {
           apikey:
-            "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImhscnZjamptd3h6cWl4endna3RkIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTcxOTEyNTQyMCwiZXhwIjoyMDM0NzAxNDIwfQ.xtOYjNRRkHEUFJCbGrG7dGd4KONhxTVRJxZ0dZkPfX8",
+            process.env.VITE_SUPABASE_SERVICE_ROLE_KEY,
           Authorization:
-            "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImhscnZjamptd3h6cWl4endna3RkIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTcxOTEyNTQyMCwiZXhwIjoyMDM0NzAxNDIwfQ.xtOYjNRRkHEUFJCbGrG7dGd4KONhxTVRJxZ0dZkPfX8",
+            "Bearer " + process.env.VITE_SUPABASE_SERVICE_ROLE_KEY,
           "Content-Type": "application/json",
         },
       }

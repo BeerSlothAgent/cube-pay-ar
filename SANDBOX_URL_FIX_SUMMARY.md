@@ -128,7 +128,7 @@ const qr_code_url = payment_url; // Use same URL for QR code
 
 ```bash
 REVOLUT_CLIENT_ID=96ca6a20-254d-46e7-aad1-46132e087901
-REVOLUT_API_KEY=sk_ZXzrNQBu3jAgK310spMgznoZxqclcsIP7BdZmUXo...
+REVOLUT_API_KEY=your_revolut_api_key_here
 REVOLUT_API_BASE_URL=https://sandbox-merchant.revolut.com
 ```
 
