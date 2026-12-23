@@ -3,7 +3,7 @@ import { createClient } from "@supabase/supabase-js";
 // Configuration
 const SUPABASE_URL = "https://ncjbwzibnqrbrvicdmec.supabase.co";
 const SUPABASE_SERVICE_KEY =
-  "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im5jamJ3emlibnFyYnJ2aWNkbWVjIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc2MTQ3MzMwMCwiZXhwIjoyMDc3MDQ5MzAwfQ.5LiZQFdXgyMnM_HDVW5ZLTGuhF_9xOAbXEJ6yeJ_yTk";
+  process.env.VITE_SUPABASE_SERVICE_ROLE_KEY;
 
 console.log("🔧 Testing Data Addition");
 console.log("========================");

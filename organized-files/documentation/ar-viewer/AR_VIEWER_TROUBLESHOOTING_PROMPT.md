@@ -16,8 +16,8 @@ Supabase has disabled legacy JWT-format API keys. The application needs to use t
 
 ```env
 VITE_SUPABASE_URL=https://ncjbwzibnqrbrvicdmec.supabase.co
-VITE_SUPABASE_ANON_KEY=sb_publishable_nDOtY1UHyrKCWlu2hU2ueg_fRRYs0hA
-VITE_SUPABASE_SERVICE_ROLE_KEY=sb_secret_s3sWA4HPYMpD-_I-GEzsIw_g92UJm9S
+VITE_SUPABASE_ANON_KEY=your_supabase_anon_key_here
+VITE_SUPABASE_SERVICE_ROLE_KEY=your_supabase_service_role_key_here
 ```
 
 ### **❌ Problematic Keys (Legacy Format - DISABLED):**
@@ -156,8 +156,8 @@ Replace the legacy JWT keys with new format:
 ```env
 # Replace in .env file
 VITE_SUPABASE_URL=https://ncjbwzibnqrbrvicdmec.supabase.co
-VITE_SUPABASE_ANON_KEY=sb_publishable_nDOtY1UHyrKCWlu2hU2ueg_fRRYs0hA
-VITE_SUPABASE_SERVICE_ROLE_KEY=sb_secret_s3sWA4HPYMpD-_I-GEzsIw_g92UJm9S
+VITE_SUPABASE_ANON_KEY=your_supabase_anon_key_here
+VITE_SUPABASE_SERVICE_ROLE_KEY=your_supabase_service_role_key_here
 ```
 
 ### **Step 2: Restart Development Server**

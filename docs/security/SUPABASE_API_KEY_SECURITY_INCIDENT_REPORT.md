@@ -62,7 +62,7 @@ curl -H "apikey: eyJ..." "https://ncjbwzibnqrbrvicdmec.supabase.co/rest/v1/deplo
 ```javascript
 // Legacy API Key Format (COMPROMISED):
 const SUPABASE_ANON_KEY =
-  "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im5jamJ3emlibkVyYnJ2aWNkbWVjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3MjY2ODQ4MzEsImV4cCI6MjA0MjI2MDgzMX0.koX7JYwhDEQ-VWN5vd-w2BWuIOzv2yE5WUjgxgdLjDQ";
+  "your_supabase_anon_key_here";
 
 // Database connectivity test revealed:
 // ❌ OLD KEY: 401 Unauthorized
@@ -82,7 +82,7 @@ const SUPABASE_ANON_KEY =
 VITE_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
 
 # AFTER (Secure sb_ format):
-VITE_SUPABASE_ANON_KEY=sb_publishable_nDOtY1UHyrKCWlu2hU2ueg_fRRYs0hA
+VITE_SUPABASE_ANON_KEY=your_supabase_anon_key_here
 VITE_SUPABASE_URL=https://ncjbwzibnqrbrvicdmec.supabase.co
 ```
 
@@ -93,7 +93,7 @@ VITE_SUPABASE_URL=https://ncjbwzibnqrbrvicdmec.supabase.co
 VITE_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
 
 # AFTER: Updated with new secure key
-VITE_SUPABASE_ANON_KEY=sb_publishable_nDOtY1UHyrKCWlu2hU2ueg_fRRYs0hA
+VITE_SUPABASE_ANON_KEY=your_supabase_anon_key_here
 
 # CRITICAL: Vite loads .env.local BEFORE .env
 # This caused browser cache issues as old key persisted
@@ -126,7 +126,7 @@ const supabaseUrl =
   "https://ncjbwzibnqrbrvicdmec.supabase.co";
 const supabaseKey =
   import.meta.env.VITE_SUPABASE_ANON_KEY ||
-  "sb_publishable_nDOtY1UHyrKCWlu2hU2ueg_fRRYs0hA";
+  "your_supabase_anon_key_here";
 
 // SECURITY IMPROVEMENT: Proper error handling added
 if (!supabaseKey || supabaseKey.startsWith("eyJ")) {
@@ -166,7 +166,7 @@ if (!supabaseKey || supabaseKey.startsWith("eyJ")) {
 1. **New Secure Keys Generated:**
 
    - **Format:** `sb_publishable_` prefix (Supabase secure format)
-   - **Key:** `sb_publishable_nDOtY1UHyrKCWlu2hU2ueg_fRRYs0hA`
+   - **Key:** `your_supabase_anon_key_here`
    - **Validation:** Tested before deployment
 
 2. **Environment File Updates:**
@@ -215,8 +215,8 @@ if (!supabaseKey || supabaseKey.startsWith("eyJ")) {
 
    ```bash
    # Direct API test with new keys
-   curl -H "apikey: sb_publishable_nDOtY1UHyrKCWlu2hU2ueg_fRRYs0hA" \
-        -H "Authorization: Bearer sb_publishable_nDOtY1UHyrKCWlu2hU2ueg_fRRYs0hA" \
+   curl -H "apikey: your_supabase_anon_key_here" \
+        -H "Authorization: Bearer your_supabase_anon_key_here" \
         "https://ncjbwzibnqrbrvicdmec.supabase.co/rest/v1/deployed_objects?select=id&limit=1"
    # Result: ✅ 200 OK with agent data
    ```

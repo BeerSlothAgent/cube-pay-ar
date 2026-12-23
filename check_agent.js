@@ -2,7 +2,7 @@ async function checkLatestAgent() {
   try {
     const supabaseUrl = "https://hlrvcjjmwxzqixzwgktd.supabase.co";
     const supabaseKey =
-      "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImhscnZjamptd3h6cWl4endna3RkIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTcxOTEyNTQyMCwiZXhwIjoyMDM0NzAxNDIwfQ.xtOYjNRRkHEUFJCbGrG7dGd4KONhxTVRJxZ0dZkPfX8";
+      process.env.VITE_SUPABASE_SERVICE_ROLE_KEY;
 
     const response = await fetch(
       supabaseUrl + "/rest/v1/deployed_objects?order=created_at.desc&limit=1",

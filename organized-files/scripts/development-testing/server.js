@@ -40,7 +40,7 @@ const REVOLUT_ACCESS_TOKEN =
 const REVOLUT_API_BASE_URL =
   process.env.REVOLUT_API_BASE_URL || "https://sandbox-merchant.revolut.com";
 const REVOLUT_WEBHOOK_SECRET =
-  process.env.REVOLUT_WEBHOOK_SECRET || "wsk_fRlH03El2veJJEIMalmaTMQ06cKP9sSb";
+  process.env.REVOLUT_WEBHOOK_SECRET || "your_revolut_webhook_secret_here";
 
 // Mock mode toggle (set via environment variable)
 const USE_MOCK_CARDS = process.env.USE_MOCK_CARDS === "true";

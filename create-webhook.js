@@ -2,7 +2,7 @@
 import https from "https";
 
 const API_KEY =
-  "sk_ZXzrNQBu3jAgK310spMgznoZxqclcsIP7BdZmUXo-UYMAfAfbX_ANT0mZokp12st";
+  "your_revolut_api_key_here";
 const WEBHOOK_URL = "https://8323ecb51478.ngrok-free.app/api/revolut/webhook"; // Actual ngrok URL
 
 const data = JSON.stringify({

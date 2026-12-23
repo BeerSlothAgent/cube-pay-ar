@@ -27,7 +27,7 @@ https://revolut.me/pay/revolut_1760627374962_uet4qh4x3
 
 - **What**: Your developer account that RECEIVES payments
 - **Client ID**: `96ca6a20-254d-46e7-aad1-46132e087901`
-- **API Key**: `sk_ZXzrNQBu3jAgK310spMgznoZxqclcsIP7BdZmUXo...`
+- **API Key**: `your_revolut_api_key_here...`
 - **Purpose**: This is where test payments will be sent TO
 - **Status**: ✅ Already configured in your `.env`
 
@@ -192,14 +192,14 @@ cat .env | grep REVOLUT
 # Should show:
 # REVOLUT_API_BASE_URL=https://sandbox-merchant.revolut.com
 # REVOLUT_CLIENT_ID=96ca6a20-254d-46e7-aad1-46132e087901
-# REVOLUT_API_KEY=sk_ZXzrNQBu3jAgK310spMgznoZxqclcsIP7BdZmUXo...
+# REVOLUT_API_KEY=your_revolut_api_key_here
 ```
 
 ### Test Direct API Call (Optional)
 
 ```bash
 curl -X POST https://sandbox-merchant.revolut.com/api/1.0/orders \
-  -H "Authorization: Bearer sk_ZXzrNQBu3jAgK310spMgznoZxqclcsIP7BdZmUXo..." \
+  -H "Authorization: Bearer your_revolut_api_key_here..." \
   -H "Content-Type: application/json" \
   -d '{
     "amount": 1000,

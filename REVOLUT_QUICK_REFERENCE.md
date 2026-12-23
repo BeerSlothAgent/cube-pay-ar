@@ -91,7 +91,7 @@ POST / api / revolut / webhook;
 Client ID: 96ca6a20-254d-46e7-aad1-46132e087901
 Access Token: sand_vfUxRQdLU8kVlztOYCLYNcXrBh0wXoKqGj0C7uIVxCc
 API Base URL: https://sandbox-merchant.revolut.com
-Webhook Secret: wsk_fRlH03El2veJJEIMalmaTMQ06cKP9sSb
+Webhook Secret: your_revolut_webhook_secret_here
 Webhook URL: https://8323ecb51478.ngrok-free.app/api/revolut/webhook
 Webhook ID: ddc3b9a5-c521-4c84-8a03-6a7a6370c079
 ```

@@ -38,7 +38,7 @@ if [ -f .env ]; then
         # Backup current .env
         cp .env .env.backup.$(date +%s)
         # Update the key if it's not already the new format
-        sed -i 's/VITE_SUPABASE_ANON_KEY=eyJ.*/VITE_SUPABASE_ANON_KEY=sb_publishable_nDOtY1UHyrKCWlu2hU2ueg_fRRYs0hA/' .env
+        sed -i 's/VITE_SUPABASE_ANON_KEY=eyJ.*/VITE_SUPABASE_ANON_KEY=your_supabase_anon_key_here/' .env
         echo "✅ .env file updated with new API key"
     fi
 else
@@ -46,8 +46,8 @@ else
     echo "Creating .env file with new API keys..."
     cat > .env << EOF
 VITE_SUPABASE_URL=https://ncjbwzibnqrbrvicdmec.supabase.co
-VITE_SUPABASE_ANON_KEY=sb_publishable_nDOtY1UHyrKCWlu2hU2ueg_fRRYs0hA
-VITE_SUPABASE_SERVICE_ROLE_KEY=sb_secret_s3sWA4HPYMpD-_I-GEzsIw_g92UJm9S
+VITE_SUPABASE_ANON_KEY=your_supabase_anon_key_here
+VITE_SUPABASE_SERVICE_ROLE_KEY=your_supabase_service_role_key_here
 EOF
     echo "✅ .env file created"
 fi
@@ -64,8 +64,8 @@ const testConnection = () => {
     path: '/rest/v1/deployed_objects?select=id&limit=1',
     method: 'GET',
     headers: {
-      'apikey': 'sb_publishable_nDOtY1UHyrKCWlu2hU2ueg_fRRYs0hA',
-      'Authorization': 'Bearer sb_publishable_nDOtY1UHyrKCWlu2hU2ueg_fRRYs0hA',
+      'apikey': 'your_supabase_anon_key_here',
+      'Authorization': 'Bearer your_supabase_anon_key_here',
       'Content-Type': 'application/json'
     }
   };
@@ -166,7 +166,7 @@ echo ""
 
 # Export environment variables for the session
 export VITE_SUPABASE_URL="https://ncjbwzibnqrbrvicdmec.supabase.co"
-export VITE_SUPABASE_ANON_KEY="sb_publishable_nDOtY1UHyrKCWlu2hU2ueg_fRRYs0hA"
+export VITE_SUPABASE_ANON_KEY="your_supabase_anon_key_here"
 
 # Start with maximum cache clearing
 npm run dev -- --port 5173 --force --clearScreen false
