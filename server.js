@@ -36,7 +36,7 @@ app.use(express.json());
 // Revolut API Configuration
 const REVOLUT_ACCESS_TOKEN =
   process.env.REVOLUT_ACCESS_TOKEN ||
-  "sand_vfUxRQdLU8kVlztOYCLYNcXrBh0wXoKqGj0C7uIVxCc";
+  "your_revolut_access_token_here";
 const REVOLUT_API_BASE_URL =
   process.env.REVOLUT_API_BASE_URL || "https://sandbox-merchant.revolut.com";
 const REVOLUT_WEBHOOK_SECRET =
