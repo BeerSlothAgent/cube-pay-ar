@@ -89,7 +89,7 @@ POST / api / revolut / webhook;
 
 ```bash
 Client ID: 96ca6a20-254d-46e7-aad1-46132e087901
-Access Token: sand_vfUxRQdLU8kVlztOYCLYNcXrBh0wXoKqGj0C7uIVxCc
+Access Token: your_revolut_access_token_here
 API Base URL: https://sandbox-merchant.revolut.com
 Webhook Secret: your_revolut_webhook_secret_here
 Webhook URL: https://8323ecb51478.ngrok-free.app/api/revolut/webhook
